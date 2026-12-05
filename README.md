@@ -12,7 +12,7 @@ Curious explorer · Building Rust systems, media tooling, AI privacy guides, and
 
 <p align="center">
   <a href="https://github.com/xialuyu5-oss/telepulse-oss">
-    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png" alt="TelePulse OSS — Obsidian Studio Workbench, 1080p Quality Selector & Multi-Thread Inspector" />
+    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png?v=2" alt="TelePulse OSS — Obsidian Studio Workbench, 1080p Quality Selector & Multi-Thread Inspector" />
   </a>
   <br />
   <sub><b>TelePulse OSS</b> — Obsidian Studio dark desktop UI (Rust + Tauri v2 + React): MTProto &amp; multi-platform 1080p downloader, HTTP 206 streaming, and encrypted 2-video/day vault.</sub>

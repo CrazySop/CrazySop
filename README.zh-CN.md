@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/xialuyu5-oss/telepulse-oss">
-    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png" alt="TelePulse OSS 工作台与 1080P 多线程解析下载界面" />
+    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png?v=2" alt="TelePulse OSS 工作台与 1080P 多线程解析下载界面" />
   </a>
   <br />
   <sub><b>TelePulse OSS</b> — Obsidian Studio 深色桌面工作台（Rust + Tauri v2 + React）：MTProto 与多平台 1080P 解析下载、环回 HTTP 206 边下边播及每日 2 视频本地加密配额。</sub>

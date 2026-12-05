@@ -12,7 +12,7 @@ Curious explorer · Rust システム基盤、メディアツール、AI プラ�
 
 <p align="center">
   <a href="https://github.com/xialuyu5-oss/telepulse-oss">
-    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png" alt="TelePulse OSS Obsidian Studio ワークベンチ ＆ 1080p インスペクター" />
+    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png?v=2" alt="TelePulse OSS Obsidian Studio ワークベンチ ＆ 1080p インスペクター" />
   </a>
   <br />
   <sub><b>TelePulse OSS</b> — Obsidian Studio ダークデスクトップ UI（Rust + Tauri v2 + React）：MTProto ＆ 1080p 動画ダウンローダー、ループバック HTTP 206 ストリーミング、1日2本のローカル暗号化枠。</sub>
