@@ -8,6 +8,16 @@
 
 ---
 
+## 主打界面预览 — [`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)
+
+<p align="center">
+  <a href="https://github.com/xialuyu5-oss/telepulse-oss">
+    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png" alt="TelePulse OSS 工作台与 1080P 多线程解析下载界面" />
+  </a>
+  <br />
+  <sub><b>TelePulse OSS</b> — Obsidian Studio 深色桌面工作台（Rust + Tauri v2 + React）：MTProto 与多平台 1080P 解析下载、环回 HTTP 206 边下边播及每日 2 视频本地加密配额。</sub>
+</p>
+
 ## 全部公开仓库总览（共 8 个）
 
 由于 GitHub 主页默认 Pinned 区域最多只能展示 6 个卡片，这里直接将 `xialuyu5-oss` 下的全部 8 个公开仓库置顶展示在主页最外层，方便一键访问。

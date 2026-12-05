@@ -8,6 +8,16 @@ Curious explorer · Building Rust systems, media tooling, AI privacy guides, and
 
 ---
 
+## Featured UI Preview — [`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)
+
+<p align="center">
+  <a href="https://github.com/xialuyu5-oss/telepulse-oss">
+    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png" alt="TelePulse OSS — Obsidian Studio Workbench, 1080p Quality Selector & Multi-Thread Inspector" />
+  </a>
+  <br />
+  <sub><b>TelePulse OSS</b> — Obsidian Studio dark desktop UI (Rust + Tauri v2 + React): MTProto &amp; multi-platform 1080p downloader, HTTP 206 streaming, and encrypted 2-video/day vault.</sub>
+</p>
+
 ## All Public Repositories (8)
 
 Because GitHub's profile Overview only pins up to 6 cards by default, all 8 public repositories under `xialuyu5-oss` are indexed directly here on the front page.
