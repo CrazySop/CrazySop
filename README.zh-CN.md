@@ -1,41 +1,50 @@
-# RootSeeker (`xialuyu5-oss`)
+![CrazySo · RootSeeker](signal.png)
 
-[English](README.md) | **简体中文** | [日本語](README.ja.md)
+[English](https://github.com/CrazySop/CrazySop/blob/main/README.md)　·　**简体中文**　·　[日本語](https://github.com/CrazySop/CrazySop/blob/main/README.ja.md)　·　**[浏览交互作品集 ↗](https://crazysop.github.io/?lang=zh-CN)**
 
-好奇的探索者 · 专注纯 Rust 系统工程、媒体工具、AI 隐私指南与多语言交互式科普/手册项目。
+**独立开发者 CrazySo**
 
-> **协作说明**：这些开源项目由维护者设定目标、审核结果并决定最终发布内容，过程中与 ChatGPT、Grok Build、Devin 和 Antigravity 协同开发；均为独立开源项目，非 OpenAI、xAI、Cognition 或 Google 官方产品。
+为了让你少点两下鼠标，我能写两天代码。  
+至于那座 [AI 科技馆](https://github.com/CrazySop/zhixu-ai-museum/blob/main/README.zh-CN.md)，纯粹是因为好玩。
+
+## 01　代表作品
+
+| [![本地账号管理器 · 品牌图](local-account-manager.png)](https://github.com/CrazySop/local-account-manager/blob/main/.github/README.md) | [![扫描工坊 · 设计稿 · 调色示意](scanworkshop.png)](https://github.com/CrazySop/scanworkshop/blob/main/README.md) |
+| :--- | :--- |
+| **[本地账号管理器](https://github.com/CrazySop/local-account-manager/blob/main/.github/README.md)**<br>`仅源码` · 品牌图<br>在本机加密保存密码、动态验证码和续费提醒，无需云账号。<br>Argon2id · AES-256-GCM | **[扫描工坊](https://github.com/CrazySop/scanworkshop/blob/main/README.md)**<br>`非商业授权源码` · 设计稿 · 调色示意<br>拍下纸质文件，校正透视，在导出的 PDF 中直接搜索文字。<br>[导出风险公告](https://github.com/CrazySop/scanworkshop/blob/main/docs/security/advisory-2026-001-crop-text-layer.md) |
+
+| [![TelePulse OSS · 运行截图](telepulse-oss.png)](https://github.com/CrazySop/telepulse-oss/blob/main/README.zh-CN.md) | [![知序 AI 科技馆 · 展馆封面](zhixu-ai-museum.png)](https://github.com/CrazySop/zhixu-ai-museum/blob/main/README.zh-CN.md) |
+| :--- | :--- |
+| **[TelePulse OSS](https://github.com/CrazySop/telepulse-oss/blob/main/README.zh-CN.md)**<br>`仅源码` · 运行截图<br>在桌面管理本地视频，通过本机 HTTP 服务串流 Telegram 媒体。<br>在线提取每天 2 个不同视频 · 1080p | **[知序 AI 科技馆](https://github.com/CrazySop/zhixu-ai-museum/blob/main/README.zh-CN.md)**<br>`八种语言` · 展馆封面<br>沿六幕展览、12 个概念展柜和 108 篇档案文章，探索 AI 如何做出判断。<br>[在线体验](https://xialuyu5-oss.github.io/zhixu-ai-museum/) · 站内可切换语言 |
+
+## 02　工程工具
+
+**[ChronoBridge](https://github.com/CrazySop/chronobridge/blob/main/docs/README.zh-CN.md)**　`研究项目` · Rust · C++ · FFI  
+把同一批输入交给 C++ 和 Rust 两套传输引擎，比对结果后再逐步迁移。  
+[验证流程](https://github.com/CrazySop/chronobridge/blob/main/.github/workflows/differential-miri-ci.yml)
+
+**[Colab GPU Guardian](https://github.com/CrazySop/colab-gpu-guardian/blob/main/README.zh-CN.md)**　`仅源码` · Python · PowerShell · vLLM  
+按计算单元预算、空闲时间和工作时段管理 Colab 使用。  
+[配置示例](https://github.com/CrazySop/colab-gpu-guardian/blob/main/config/config.example.json)
+
+**[ClipNest](https://github.com/CrazySop/clipnest/blob/main/README.zh-CN.md)**　`预览版` · Python · Web · Android  
+自托管网页下载器，或自行构建 Android 客户端在手机上处理视频。 v1.4.0-alpha.2 提供网页和电脑端包，不含 APK。主分支的后续改动未编入这些附件。  
+[发布附件](https://github.com/CrazySop/clipnest/releases/tag/v1.4.0-alpha.2) · [Android 构建](https://github.com/CrazySop/clipnest/blob/main/clients/android/README.md)
+
+## 03　交互与学习
+
+**[AI 隐私开关](https://github.com/CrazySop/ai-privacy-switches/blob/main/README.zh-CN.md)**　`速查指南` · HTML · Excel · PowerPoint  
+对照 23 张设置截图，分别检查 68 款 AI 工具的训练授权、记忆与遥测选项。  
+[在线体验](https://xialuyu5-oss.github.io/ai-privacy-switches/)
+
+**[SOMA](https://github.com/CrazySop/soma-anatomy-health/blob/main/README.zh-CN.md)**　`本机演示` · WebGL · Three.js · Python  
+在三维模型上选中肌肉，查看关联动作，并排比较两种身体组成。  
+[素材许可](https://github.com/CrazySop/soma-anatomy-health/blob/main/ASSET-LICENSES.md)
+
+**[双商训练手册](https://github.com/CrazySop/dual-quotient-manual/blob/main/README.zh-CN.md)**　`已发布` · Next.js · TypeScript · v0.4.0  
+从 24 题自评开始，在 18 章内容中挑选每天可以实践的练习。  
+[在线体验](https://xialuyu5-oss.github.io/dual-quotient-manual/) · [Windows x64 ZIP](https://github.com/CrazySop/dual-quotient-manual/releases/download/v0.4.0/dual-quotient-manual-v0.4.0-windows-x64.zip)
 
 ---
 
-## 主打界面预览 — [`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)
-
-<p align="center">
-  <a href="https://github.com/xialuyu5-oss/telepulse-oss">
-    <img src="https://raw.githubusercontent.com/xialuyu5-oss/telepulse-oss/main/docs/screenshots/01-workbench.png?v=2" alt="TelePulse OSS 工作台与 1080P 多线程解析下载界面" />
-  </a>
-  <br />
-  <sub><b>TelePulse OSS</b> — Obsidian Studio 深色桌面工作台（Rust + Tauri v2 + React）：MTProto 与多平台 1080P 解析下载、环回 HTTP 206 边下边播及每日 2 视频本地加密配额。</sub>
-</p>
-
-## 全部公开仓库总览（共 8 个）
-
-由于 GitHub 主页默认 Pinned 区域最多只能展示 6 个卡片，这里直接将 `xialuyu5-oss` 下的全部 8 个公开仓库置顶展示在主页最外层，方便一键访问。
-
-### 系统底座、音视频与 GPU 工具
-
-| 仓库 | 技术栈 | 核心定位 | 链接 |
-| --- | --- | --- | --- |
-| **[`telepulse-oss`](https://github.com/xialuyu5-oss/telepulse-oss)** | Rust · Tauri v2 · React | 纯 Rust MTProto + 多平台 1080P 视频解析/下载与环回 HTTP 206 流播放客户端，内置每日 2 个不同视频的本地加密配额保险箱。 | [进入仓库](https://github.com/xialuyu5-oss/telepulse-oss) · MIT |
-| **[`chronobridge`](https://github.com/xialuyu5-oss/chronobridge)** | Rust · C/C++ | 面向 C/C++ 项目的 9-crate Safe-Rust 零拷贝渐进迁移方案，包含权限隔离 `libloading` 差分模糊测试与 Miri strict-provenance FFI 门禁。 | [进入仓库](https://github.com/xialuyu5-oss/chronobridge) |
-| **[`clipnest`](https://github.com/xialuyu5-oss/clipnest)** | Python · Web · Android | 支持自部署 Web 与 Android 本地运行的跨平台视频下载器（含轻量微信端预览）。 | [进入仓库](https://github.com/xialuyu5-oss/clipnest) · MIT |
-| **[`colab-gpu-guardian`](https://github.com/xialuyu5-oss/colab-gpu-guardian)** | Python · GPU | 可配置 Colab GPU 抢占守护脚本、双心跳保活、防烧卡花费守卫及 Qwen4-35B-A3B vLLM / 双 3090 选型指南。 | [进入仓库](https://github.com/xialuyu5-oss/colab-gpu-guardian) · MIT |
-
-### AI 隐私安全、科学展览与交互手册
-
-| 仓库 | 技术栈 | 核心定位 | 链接 |
-| --- | --- | --- | --- |
-| **[`ai-privacy-switches`](https://github.com/xialuyu5-oss/ai-privacy-switches)** | HTML · 中/英/日三语 | 3 秒速查 AI Agent、IDE 与网页对话隐私/记忆/防训练开关全手册，覆盖 26 个产品家族、68 款工具（含 23 张真实截图与 PPT/Excel/TOML）。 | [进入仓库](https://github.com/xialuyu5-oss/ai-privacy-switches) · [在线访问](https://xialuyu5-oss.github.io/ai-privacy-switches/) · MIT |
-| **[`zhixu-ai-museum`](https://github.com/xialuyu5-oss/zhixu-ai-museum)** | HTML · 8 种语言 | 知序 AI 科学馆（ZhiXu AI Science Museum）：6 幕交互式展览，探索 AI 底层机制、能力边界与人类判断力。 | [进入仓库](https://github.com/xialuyu5-oss/zhixu-ai-museum) · [在线访问](https://xialuyu5-oss.github.io/zhixu-ai-museum/) |
-| **[`soma-anatomy-health`](https://github.com/xialuyu5-oss/soma-anatomy-health)** | HTML · WebGL / Three.js | SOMA 3D 人体解剖与健康交互探索器，涵盖 2,914 个解剖结构、肌群联动训练及 A/B 体态成分对比。 | [进入仓库](https://github.com/xialuyu5-oss/soma-anatomy-health) |
-| **[`dual-quotient-manual`](https://github.com/xialuyu5-oss/dual-quotient-manual)** | TypeScript · Next.js | 双商训练手册：18 章交互指南、24 题自测评估与每日训练工坊，支持 9 种语言。 | [进入仓库](https://github.com/xialuyu5-oss/dual-quotient-manual) |
+这些是独立项目。由我确定方向、审核成果，ChatGPT、Grok Build、Devin 和 Antigravity 参与协作。使用条件请以各仓库许可为准。
